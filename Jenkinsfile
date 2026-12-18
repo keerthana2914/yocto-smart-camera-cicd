@@ -1,14 +1,18 @@
 
+          
+     
+                
+
 pipeline {
     agent any
 
     stages {
 
         stage('Checkout') {
-           steps {
-              checkout scm
-          }
-      }
+            steps {
+                checkout scm
+            }
+        }
 
         stage('Check Environment') {
             steps {
@@ -50,6 +54,15 @@ pipeline {
 
             archiveArtifacts artifacts: 'reports/test_report.html',
                              allowEmptyArchive: true
+
+            publishHTML(target: [
+                reportDir: 'reports',
+                reportFiles: 'test_report.html',
+                reportName: 'Camera Test HTML Report',
+                keepAll: true,
+                alwaysLinkToLastBuild: true,
+                allowMissing: true
+            ])
         }
 
         success {
