@@ -1,0 +1,12 @@
+
+{
+    "project_name": "Smart Camera Streaming Platform",
+    "yocto_release": "Scarthgap",
+    "machine": "raspberrypi4",
+    "image": "core-image-base",
+    "camera_sensor": "IMX219",
+    "video_resolution": "1280x720",
+    "frame_rate": 30,
+    "video_codec": "H264",
+    "streaming_protocol": "RTSP"
+}
