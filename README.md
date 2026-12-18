@@ -86,3 +86,4 @@ The current tests validate configuration files and software pipeline components.
 - Automate test execution on every code push.
 - Publish HTML and JUnit reports through Jenkins.
 - Add full Yocto build validation when a suitable build environment is available.
+# GitHub webhook test
